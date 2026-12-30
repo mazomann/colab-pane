@@ -1,0 +1,10 @@
+{
+  "name": "colab-pane",
+  "version": "0.4.1",
+  "description": "Google Colab inside Claude Code: a strip, notebook cells in the chat, and the whole notebook in a pane. Unofficial, not made by Google.",
+  "author": {
+    "name": "mazomann"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

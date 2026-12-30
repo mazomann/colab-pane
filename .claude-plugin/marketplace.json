@@ -1,0 +1,12 @@
+{
+  "name": "mazomann",
+  "owner": {
+    "name": "mazomann"
+  },
+  "plugins": [
+    {
+      "name": "colab-pane",
+      "source": "./"
+    }
+  ]
+}
